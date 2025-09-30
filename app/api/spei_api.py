@@ -7,7 +7,7 @@ import numpy as np
 
 router = APIRouter()
 
-points_df = pd.read_csv("app/data/woreda_points.csv")
+points_df = pd.read_csv("app/data/woreda_points_5km.csv")
 CACHE_FILE = Path("app/cache/spei_cache.parquet")
 
 class WoredaRequest(BaseModel):
